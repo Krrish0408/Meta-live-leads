@@ -16,7 +16,7 @@ export default function App() {
     try {
       const response = await fetch(`${API_URL}/leads`, {
         headers: {
-          'x-api-key': 'f6786de736d8d0583faeb6f400a4b31d68044b0b1285c1dc503f007a4b2e5e79',
+          'x-api-key': `${process.env.CLIENT_API_KEY}`,
           'ngrok-skip-browser-warning': 'true',
         },
       });
@@ -37,7 +37,7 @@ export default function App() {
   useEffect(() => {
     const socket = io(API_URL, {
       auth: {
-        apiKey: 'f6786de736d8d0583faeb6f400a4b31d68044b0b1285c1dc503f007a4b2e5e79',
+        apiKey: `${process.env.CLIENT_API_KEY}`,
       },
     });
 
