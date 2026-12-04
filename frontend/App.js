@@ -4,7 +4,7 @@ import { StyleSheet, Text, View, FlatList, Image } from 'react-native';
 import { io } from 'socket.io-client';
 
 
-const API_URL = 'https://zoologist-thinness-deed.ngrok-free.dev';
+EXPO_PUBLIC_API_URL=https://your-actual-ngrok-url
 
 
 export default function App() {
