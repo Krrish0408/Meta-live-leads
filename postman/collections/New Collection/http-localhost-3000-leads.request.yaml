@@ -4,7 +4,7 @@ description: ""
 url: http://localhost:3000/leads?
 method: GET
 headers:
-  x-api-key: 7b9058d9c85470f147be63826044dbd109e284c12b27662fd0a59413cec5b60f
+  x-api-key: "{{CLIENT_API_KEY}}"
 queryParams:
   "": null
 body:
